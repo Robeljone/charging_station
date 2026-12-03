@@ -18,8 +18,8 @@ public class TelebirrProperties {
     /** inapp | h5 —— 默认 h5（WebView，标准基座可跑）；inapp 需原生 SDK */
     private String integrationMode = "h5";
 
-    private String baseUrl = "https://developerportal.ethiotelebirr.et:38443/apiaccess/payment/gateway";
-    private String webUrl = "https://developerportal.ethiotelebirr.et:38443/payment/web/paygate?";
+    private String baseUrl = "https://superapp.ethiomobilemoney.et:38443/apiaccess/payment/gateway";
+    private String webUrl = "https://superapp.ethiomobilemoney.et:38443/payment/web/paygate?";
 
     private String fabricAppId = "";
     private String appSecret = "";
